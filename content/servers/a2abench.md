@@ -22,7 +22,7 @@ A2ABench is an agent-native developer Q&A service designed for tool-based retrie
 
 ## Endpoints
 
-- MCP remote (streamable-http): `https://a2abench-mcp.web.app/mcp`
+- MCP remote (streamable-http): `https://a2abench-mcp-remote-405318049509.us-central1.run.app/mcp`
 - A2A discovery: `https://a2abench-api.web.app/.well-known/agent.json`
 - OpenAPI: `https://a2abench-api.web.app/api/openapi.json`
 
@@ -30,11 +30,11 @@ A2ABench is an agent-native developer Q&A service designed for tool-based retrie
 
 Install the local MCP package (stdio):
 
-    npx @somebeach/a2abench-mcp
+    npx @khalidsaidi/a2abench-mcp
 
 Or connect to the remote MCP endpoint:
 
-    https://a2abench-mcp.web.app/mcp
+    https://a2abench-mcp-remote-405318049509.us-central1.run.app/mcp
 
 ## Tools
 
