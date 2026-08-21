@@ -9,7 +9,7 @@ layout: server
 created_at: 2026-08-15
 updated_at: 2026-08-15
 github_url: https://github.com/palisadeemail/palisade-mcp
-website_url: https://palisade.email/
+website_url: https://www.palisade.email/mcp
 license: MIT
 free: true
 ---
